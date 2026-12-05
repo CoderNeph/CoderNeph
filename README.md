@@ -1,37 +1,34 @@
-# Hey, I'm Nasrin! 👋
-**Developer · Data & Analytics · Lifelong Learner**
+# Hi, I'm Nasrin Pherdowsi 👋
+**Data Analyst & Full-Stack Developer · Quantitative Research · Builder**
 
-Turning raw data and ideas into clear, practical projects—one step at a time.
+Building data-driven tools and practical applications—currently building **DataPilot**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-CoderNeph-181717?style=flat-square&logo=github)](https://github.com/CoderNeph)
+[![Profile](https://img.shields.io/badge/Profile-Nasrin--Pherdowsi-0A66C2?style=flat-square&logo=github)](https://github.com/Nasrin-Pherdowsi)
+[![Email](https://img.shields.io/badge/Email-its.me.nasrinpherdowsi%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:its.me.nasrinpherdowsi@gmail.com)
 
 ---
 
-### ✨ About Me
-- 📊 Exploring data analytics, patterns, and problem-solving with **Python** & **SQL**.
-- 🛠️ Building small, useful projects to learn by doing.
-- 🌱 Focused on steady progress and clear thinking over complexity.
+### About
+- **Focus:** Data analytics, quantitative research, and full-stack / SaaS product development.
+- **Currently Building:** **DataPilot**—turning data workflows and analytics into actionable tools.
+- **Approach:** Clean execution, statistical rigor, and shipping practical solutions.
 
 ---
 
-### 🛠️ Core Stack
-**Languages & Data:** Python · SQL · Data Analysis  
-**Workflow:** Git & GitHub · Problem Solving · Web & App Basics
+### Tech Stack
+- **Languages & Data:** Python, SQL, C++, JavaScript, HTML5, CSS3
+- **Data & ML:** Pandas, NumPy, Matplotlib, Scikit-learn, PyTorch, Hugging Face, LangGraph
+- **Backend, Infra & BI:** FastAPI, Postgres, Docker, Power BI, Git & GitHub
 
 ---
 
-### 🚀 Featured Work
-- **[Project Name](#)** — *One-line summary of what it builds and why it matters.* (`Python · SQL`)
-- **[Second Project Name](#)** — *One-line summary of the insight or tool you created.* (`Data Analysis`)
+### Selected Projects
+- **[Netflix User Engagement Analysis](https://github.com/Nasrin-Pherdowsi/Netflix-User-Engagement-Analysis)** — Business analytics evaluating streaming retention and churn drivers using Python and NumPy.
+- **[Quant Regime Detector](https://github.com/Nasrin-Pherdowsi/Quant-Regime-Detector)** — Event-driven quantitative backtesting framework using a Gaussian Hidden Markov Model (HMM) to classify market regimes and manage drawdown risk.
+- **[Spotify Conversion Growth Analytics](https://github.com/Nasrin-Pherdowsi/Spotify-Conversion-Growth-Analytics)** — Cohort, demographic, and behavioral analysis focused on improving Free-to-Premium conversion.
 
 ---
 
-### 📈 GitHub Snapshot
-| Learning | Problem Solving | Building | Consistency |
-| :--- | :--- | :--- | :--- |
-| New concepts | Logical thinking | Hands-on projects | Small daily steps |
-
----
-
-### 🧡 Beyond Coding
-Curiosity, thoughtful design, and finding inspiration in everyday life. Feel free to explore the repos or connect!
+### Connect
+Explore repositories on [CoderNeph](https://github.com/CoderNeph) or [Nasrin-Pherdowsi](https://github.com/Nasrin-Pherdowsi), or reach out via [email](mailto:its.me.nasrinpherdowsi@gmail.com).
