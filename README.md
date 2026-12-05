@@ -18,24 +18,21 @@
 
 ## Things I've built
 
-**[DataPilot](ADD_DATAPILOT_URL)**  
-An AI-powered personal data analyst.
-
-<sub>SAAS · DATA ANALYSIS</sub>
-
----
-
-**[PROJECT 2](ADD_URL)**  
-ADD: accurate description of the project.
-
-<sub>ADD FOCUS</sub>
-
----
-
-**[PROJECT 3](ADD_URL)**  
-ADD: accurate description of the project.
-
-<sub>ADD FOCUS</sub>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="assets/projects-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="assets/projects-light.svg"
+  />
+  <img
+    src="assets/projects-light.svg"
+    width="100%"
+    alt="Things I've built — DataPilot and selected projects"
+  />
+</picture>
 
 <br />
 
