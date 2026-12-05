@@ -1,14 +1,14 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=BFDFFF&height=9" width="100%" alt="Pastel blue header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=DCEEFF&height=8" width="100%" alt=""/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=3000&pause=1000&color=547895&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Nasrin+Pherdowsi+%F0%9F%91%8B;I+turn+data+into+ideas;I+build+things+with+code" alt="Introduction"/>
+# Nasrin Pherdowsi
 
-### Data Analyst  ·  Full-Stack Developer  ·  Quantitative Research
+**Data Analyst · Full-Stack Developer · Quantitative Research**
 
-*Curious about data, drawn to technology, always building something.*
+I work with data, explore complex problems, and build practical applications that turn ideas into useful solutions.
 
 <br/>
 
@@ -17,207 +17,153 @@
 </a>
 &nbsp;
 <a href="https://github.com/Nasrin-Pherdowsi">
-  <img src="https://img.shields.io/badge/Projects-6F91B0?style=flat-square&logo=github&logoColor=white" alt="Projects"/>
+  <img src="https://img.shields.io/badge/Projects-607D9B?style=flat-square&logo=github&logoColor=white" alt="Projects"/>
 </a>
 &nbsp;
 <a href="mailto:its.me.nasrinpherdowsi@gmail.com">
-  <img src="https://img.shields.io/badge/Email-BFDFFF?style=flat-square&logo=gmail&logoColor=405D78" alt="Email"/>
+  <img src="https://img.shields.io/badge/Contact-EAF4FF?style=flat-square&logo=gmail&logoColor=405D78" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=DCEEFF&height=2" width="72%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=DCEEFF&height=2" width="60%" alt=""/>
 
 </div>
 
-##  About me
+## About
+
+I'm interested in the intersection of **data analytics, quantitative research, and software development**.
+
+I enjoy analysing data, identifying patterns, and developing tools that make complex tasks easier to understand and use.
+
+- Currently building **DataPilot** — an AI-powered personal data analyst.
+- Exploring statistical analysis, machine learning, and quantitative methods.
+- Interested in full-stack development and building practical software products.
+
+## Selected Projects
+
+A selection of analytical projects and experiments.
 
 <table>
-<tr>
-<td width="65%" valign="middle">
-
-I enjoy working at the intersection of **data, analytical thinking, and software development**.
-
-From exploring datasets and finding patterns to building applications, I like turning complex problems into practical solutions.
-
-- 🌱 Currently building **DataPilot**, an AI-powered personal data analyst.
-- 📊 Interested in analytics, statistics and quantitative research.
-- 💻 Exploring full-stack development and intelligent applications.
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=EAF4FF&text=THINK%20%20%E2%80%A2%20%20ANALYSE%20%20%E2%80%A2%20%20BUILD&fontColor=547895&fontSize=13&height=100&section=header" width="100%" alt="Think, analyse, build"/>
-
-<sub>Currently exploring new ideas ✦</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-## ✦ Things I've built
-
-A few projects from my workspace.
-
-<table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
 **01 · DATA ANALYTICS**
 
-### 🎬 Netflix User Engagement
+### Netflix User Engagement Analysis
 
-Understanding viewing behaviour, engagement patterns and user activity.
+Exploring user activity, viewing behaviour, and engagement patterns.
 
-[<img src="https://img.shields.io/badge/VIEW_PROJECT-DFEEFC?style=for-the-badge&logo=github&logoColor=405D78" alt="View Netflix project"/>](https://github.com/Nasrin-Pherdowsi/Netflix-User-Engagement-Analysis)
+[View repository →](https://github.com/Nasrin-Pherdowsi/Netflix-User-Engagement-Analysis)
 
 </td>
-<td width="50%" valign="top">
+    <td width="50%" valign="top">
 
 **02 · QUANTITATIVE RESEARCH**
 
-### 📈 Quant Regime Detector
+### Quant Regime Detector
 
-Exploring market behaviour and identifying different market regimes.
+Analysing market behaviour and identifying different market regimes.
 
-[<img src="https://img.shields.io/badge/VIEW_PROJECT-DFEEFC?style=for-the-badge&logo=github&logoColor=405D78" alt="View Quant project"/>](https://github.com/Nasrin-Pherdowsi/Quant-Regime-Detector)
+[View repository →](https://github.com/Nasrin-Pherdowsi/Quant-Regime-Detector)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 **03 · GROWTH ANALYTICS**
 
-### 🎧 Spotify Conversion Growth
+### Spotify Conversion Growth Analytics
 
-Analysing conversion patterns, user journeys and growth opportunities.
+Exploring conversion patterns, user journeys, and growth opportunities.
 
-[<img src="https://img.shields.io/badge/VIEW_PROJECT-DFEEFC?style=for-the-badge&logo=github&logoColor=405D78" alt="View Spotify project"/>](https://github.com/Nasrin-Pherdowsi/Spotify-Conversion-Growth-Analytics)
+[View repository →](https://github.com/Nasrin-Pherdowsi/Spotify-Conversion-Growth-Analytics)
 
 </td>
-<td width="50%" valign="top">
+    <td width="50%" valign="top">
 
 **04 · CURRENTLY BUILDING**
 
-### ✨ DataPilot
+### DataPilot
 
-An AI-powered personal data analyst designed to make data exploration easier.
+An AI-powered personal data analyst focused on making data exploration more accessible.
 
-<sub>In development · More soon</sub>
+<sub>In development</sub>
 
 </td>
-</tr>
+  </tr>
 </table>
 
----
+## Technologies & Tools
 
-## 🧰 My toolkit
+The technologies I work with across analytics, development, and intelligent applications.
 
-*The technologies I use to explore, analyse and build.*
+### Languages
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=light" height="58" alt="Python, C++, JavaScript, HTML5 and CSS3"/>
+</div>
 
-### 💻 Languages
+### Data & Machine Learning
 
-<br/>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=light" height="58" alt="PyTorch and Scikit-learn"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Pandas-EAF4FF?style=for-the-badge&logo=pandas&logoColor=405D78" height="30" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-EAF4FF?style=for-the-badge&logo=numpy&logoColor=405D78" height="30" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-EAF4FF?style=for-the-badge&logo=plotly&logoColor=405D78" height="30" alt="Matplotlib"/>
+</div>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&perline=3" height="112" alt="Python, C++, JavaScript, HTML and CSS"/>
+### AI & Intelligent Applications
 
-<br/>
+<div align="left">
+  <img src="https://img.shields.io/badge/Hugging_Face-EAF4FF?style=for-the-badge&logo=huggingface&logoColor=405D78" height="30" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/LangGraph-EAF4FF?style=for-the-badge&logoColor=405D78" height="30" alt="LangGraph"/>
+</div>
 
-<sub>Python · C++ · JavaScript · HTML5 · CSS3</sub>
+### Backend & Infrastructure
 
-</td>
-<td width="50%" valign="top" align="center">
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,docker&theme=light" height="58" alt="FastAPI, PostgreSQL and Docker"/>
+</div>
 
-### 📊 Data & Machine Learning
+### Analytics & Development Tools
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn&perline=3" height="112" alt="PyTorch and Scikit-learn"/>
-
-<br/>
-
-<sub>Pandas · NumPy · Matplotlib · Scikit-learn · PyTorch</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-### ⚙️ Backend & Infrastructure
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,docker&perline=3" height="112" alt="FastAPI, PostgreSQL and Docker"/>
-
-<br/>
-
-<sub>FastAPI · PostgreSQL · Docker</sub>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🤖 AI & Developer Tools
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" height="112" alt="Git, GitHub and VS Code"/>
-
-<br/>
-
-<sub>Hugging Face · LangGraph · Power BI · Git · GitHub</sub>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<br/>
-
-<img src="https://img.shields.io/badge/PANDAS-DFEEFC?style=for-the-badge&logo=pandas&logoColor=405D78" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NUMPY-DFEEFC?style=for-the-badge&logo=numpy&logoColor=405D78" alt="NumPy"/>
-<img src="https://img.shields.io/badge/MATPLOTLIB-DFEEFC?style=for-the-badge&logo=plotly&logoColor=405D78" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/HUGGING_FACE-DFEEFC?style=for-the-badge&logo=huggingface&logoColor=405D78" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/LANGGRAPH-DFEEFC?style=for-the-badge&logoColor=405D78" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/POWER_BI-DFEEFC?style=for-the-badge&logo=powerbi&logoColor=405D78" alt="Power BI"/>
-
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" height="58" alt="Git, GitHub and VS Code"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Power_BI-EAF4FF?style=for-the-badge&logo=powerbi&logoColor=405D78" height="30" alt="Power BI"/>
 </div>
 
 ---
 
 <div align="center">
 
-## Let's connect 🩵
+## Get in touch
 
-Always happy to talk about data, technology, interesting ideas and collaborations.
+I'm always open to interesting projects, collaborations, and conversations around data and technology.
 
 <br/>
 
 <a href="mailto:its.me.nasrinpherdowsi@gmail.com">
-  <img src="https://img.shields.io/badge/GET_IN_TOUCH-547895?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch"/>
+  <img src="https://img.shields.io/badge/Send_an_email-607D9B?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/CoderNeph">GitHub</a>
 &nbsp; · &nbsp;
-<a href="https://github.com/Nasrin-Pherdowsi">Project profile</a>
+<a href="https://github.com/Nasrin-Pherdowsi">Projects</a>
 &nbsp; · &nbsp;
 <a href="mailto:its.me.nasrinpherdowsi@gmail.com">Email</a>
 
 <br/><br/>
 
-<sub>Thanks for visiting my little corner of GitHub. ☁️</sub>
+<sub>Thanks for visiting my profile.</sub>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=BFDFFF&height=9" width="100%" alt="Pastel blue footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=DCEEFF&height=8" width="100%" alt=""/>
 
 </div>
