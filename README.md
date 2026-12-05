@@ -16,13 +16,26 @@
 
 <br />
 
-### Things I've built
+## Things I've built
 
-| Project | What it does | Focus |
-| :--- | :--- | :--- |
-| [**DataPilot**](ADD_DATAPILOT_URL) | ADD: one accurate sentence about what DataPilot does | SaaS + Data Analysis |
-| [**PROJECT 2**](ADD_URL) | ADD: accurate description | ADD focus |
-| [**PROJECT 3**](ADD_URL) | ADD: accurate description | ADD focus |
+**[DataPilot](ADD_DATAPILOT_URL)**  
+An AI-powered personal data analyst.
+
+<sub>SAAS · DATA ANALYSIS</sub>
+
+---
+
+**[PROJECT 2](ADD_URL)**  
+ADD: accurate description of the project.
+
+<sub>ADD FOCUS</sub>
+
+---
+
+**[PROJECT 3](ADD_URL)**  
+ADD: accurate description of the project.
+
+<sub>ADD FOCUS</sub>
 
 <br />
 
