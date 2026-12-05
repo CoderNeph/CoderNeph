@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="assets/hero.svg?v=1" width="100%" alt="Nasrin Pherdowsi — Ex-Quant Researcher, Data Analyst and SaaS Builder" />
 </div>
@@ -21,18 +22,47 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="assets/projects-dark.svg"
+    srcset="assets/projects-dark.svg?v=1"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="assets/projects-light.svg"
+    srcset="assets/projects-light.svg?v=1"
   />
   <img
-    src="assets/projects-light.svg"
+    src="assets/projects-light.svg?v=1"
     width="100%"
     alt="Things I've built — DataPilot and selected projects"
   />
 </picture>
+
+<br />
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">What it does</th>
+      <th align="left">Focus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="ADD_DATAPILOT_URL"><strong>DataPilot</strong></a></td>
+      <td>ADD: one accurate sentence about what DataPilot does.</td>
+      <td>SaaS + Data Analysis</td>
+    </tr>
+    <tr>
+      <td><a href="ADD_PROJECT_2_URL"><strong>Project 2</strong></a></td>
+      <td>ADD: accurate project description.</td>
+      <td>ADD focus</td>
+    </tr>
+    <tr>
+      <td><a href="ADD_PROJECT_3_URL"><strong>Project 3</strong></a></td>
+      <td>ADD: accurate project description.</td>
+      <td>ADD focus</td>
+    </tr>
+  </tbody>
+</table>
 
 <br />
 
