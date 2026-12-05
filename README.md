@@ -1,125 +1,205 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=B5DBFF&height=210&section=header&text=Nasrin%20Pherdowsi&fontSize=44&fontColor=1E4F8A&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Quantitative%20Research&descSize=16&descAlignY=60&descColor=1E4F8A" width="100%" alt="Nasrin Pherdowsi, Data Analyst, Full-Stack Developer, Quantitative Research"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE,100:93C5FD&height=190&section=header&text=JAY%20GOHEL&fontSize=48&fontColor=173B65&fontAlignY=40&desc=SAAS%20BUILDER%20%C2%B7%20FULL-STACK%20DEVELOPER%20%C2%B7%20IT%20ENGINEER&descSize=14&descAlignY=62&descColor=294D73" width="100%" alt="Jay Gohel — SaaS Builder and Full-Stack Developer"/>
 
-I work with data, explore complex problems, and build practical applications that turn ideas into useful solutions.
+### Building products. Solving problems. Shipping ideas.
+
+I build full-stack applications and SaaS products, from early concepts to deployed experiences. Currently building **CVZen.me** and exploring the intersection of product engineering, business, and technology.
 
 <br/>
 
-<a href="https://github.com/CoderNeph"><img src="https://img.shields.io/badge/GitHub-1E5FAE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/jaygohel-dev"><img src="https://img.shields.io/badge/GitHub-245789?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 &nbsp;
-<a href="https://github.com/Nasrin-Pherdowsi"><img src="https://img.shields.io/badge/Projects-4A9BEA?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+<a href="https://cvzen.me"><img src="https://img.shields.io/badge/CVZen.me-4B91D1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CVZen.me"/></a>
 &nbsp;
-<a href="mailto:its.me.nasrinpherdowsi@gmail.com"><img src="https://img.shields.io/badge/Email-9CCBFF?style=for-the-badge&logo=gmail&logoColor=1E4F8A" alt="Email"/></a>
+<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Instagram-789BC2?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
+---
+
 ## About
 
-I'm interested in the intersection of **data analytics, quantitative research, and software development**. I enjoy analysing data, finding patterns, and building tools that make complex tasks easier to understand and use.
+I'm a final-year IT Engineering student at **Gujarat Technological University**, interested in building useful software and turning ideas into real products.
 
-- Exploring statistical analysis, machine learning, and quantitative methods.
-- Interested in full-stack development and practical, useful software.
+My focus is on full-stack development, SaaS development, and product engineering. I enjoy working across the development lifecycle—from understanding a problem and designing the architecture to implementing, deploying, and improving the product.
 
-> [!NOTE]
-> **Currently building DataPilot**, an AI-powered personal data analyst.
+- Building and shipping SaaS products.
+- Developing full-stack applications with the MERN stack.
+- Exploring mobile development with Flutter.
+- Strengthening problem-solving skills through Java and DSA.
+- Sharing coding insights, tools, and building experiences with the developer community.
+
+## What I'm Building
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+### CVZen.me
+
+**A resume-building SaaS platform**
+
+Building a career-focused product that helps students create professional resumes. Developed as a full-stack application with payment integration.
+
+- Live product with paying users
+- MERN stack architecture
+- Razorpay payment integration
+- Product development and iteration
+
+<a href="https://cvzen.me">Visit CVZen.me ↗</a>
+
+</td>
+<td width="35%" valign="middle" align="center">
+
+<img src="https://img.shields.io/badge/PRODUCT-LIVE-DBEAFE?style=for-the-badge&labelColor=245789" alt="Live product"/>
+
+<img src="https://img.shields.io/badge/TYPE-SaaS-DBEAFE?style=for-the-badge&labelColor=245789" alt="SaaS"/>
+
+<img src="https://img.shields.io/badge/PAYMENTS-Razorpay-DBEAFE?style=for-the-badge&labelColor=245789" alt="Razorpay integration"/>
+
+</td>
+</tr>
+</table>
 
 ## Selected Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E3F1FF&height=36&text=01%20%C2%B7%20DATA%20ANALYTICS&fontSize=13&fontColor=1E4F8A" width="100%" alt=""/>
+### Findly
 
-### Netflix User Engagement Analysis
+**Full-stack web application**
 
-Exploring user activity, viewing behaviour, and engagement patterns.
+Developed during my Software Engineering internship at Royal Technosoft Pvt. Ltd.
 
-[View repository →](https://github.com/Nasrin-Pherdowsi/Netflix-User-Engagement-Analysis)
+Worked across the product lifecycle, including requirements, architecture, implementation, testing, and delivery.
 
-</td>
-    <td width="50%" valign="top">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E3F1FF&height=36&text=02%20%C2%B7%20QUANTITATIVE%20RESEARCH&fontSize=13&fontColor=1E4F8A" width="100%" alt=""/>
-
-### Quant Regime Detector
-
-Analysing market behaviour and identifying distinct market regimes.
-
-[View repository →](https://github.com/Nasrin-Pherdowsi/Quant-Regime-Detector)
+<sub>Software Engineering Internship · Royal Technosoft</sub>
 
 </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E3F1FF&height=36&text=03%20%C2%B7%20GROWTH%20ANALYTICS&fontSize=13&fontColor=1E4F8A" width="100%" alt=""/>
+### Tailor Business Platform
 
-### Spotify Conversion Growth Analytics
+**Responsive business website**
 
-Exploring conversion patterns, user journeys, and growth opportunities.
+Designed and developed a website from scratch to help a traditional tailoring business establish an online presence.
 
-[View repository →](https://github.com/Nasrin-Pherdowsi/Spotify-Conversion-Growth-Analytics)
+Built using HTML, CSS, and JavaScript, with a focus on responsive layouts.
 
-</td>
-    <td width="50%" valign="top">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B5DBFF&height=36&text=04%20%C2%B7%20CURRENTLY%20BUILDING&fontSize=13&fontColor=1E4F8A" width="100%" alt=""/>
-
-### DataPilot
-
-An AI-powered personal data analyst that makes data exploration more accessible.
-
-<sub>In development</sub>
+<sub>Web Development · Responsive Design</sub>
 
 </td>
-  </tr>
+</tr>
 </table>
 
-## Technology Stack
+## Tech Stack
+
+<div align="center">
+
+**Full-Stack Development**
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,ts&theme=light" height="52" alt="MongoDB, Express, React, Node.js, JavaScript, TypeScript"/>
+
+<br/><br/>
+
+**Programming & Mobile Development**
+
+<img src="https://skillicons.dev/icons?i=java,flutter,dart&theme=light" height="52" alt="Java, Flutter, Dart"/>
+
+<br/><br/>
+
+**Frontend & Styling**
+
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,redux&theme=light" height="52" alt="HTML, CSS, Tailwind CSS, Redux"/>
+
+<br/><br/>
+
+**Tools & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=git,github,vercel,firebase,mysql,postman,vscode&theme=light" height="52" alt="Git, GitHub, Vercel, Firebase, MySQL, Postman, VS Code"/>
+
+<br/><br/>
+
+**Payments**
+
+<img src="https://img.shields.io/badge/Razorpay-245789?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay"/>
+
+</div>
+
+## Currently Learning
+
+| Area | Focus |
+|---|---|
+| Mobile Development | Flutter |
+| Problem Solving | Java, DSA, Dynamic Programming, Graphs |
+| Engineering | System Design |
+| Infrastructure | Cloud fundamentals |
+
+## Beyond the Code
+
+I also create content around technology, developer tools, coding insights, and MVP strategies.
 
 <table>
-  <tr>
-    <td width="26%" valign="middle"><b>Languages</b></td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=light" height="52" alt="Python, C++, JavaScript, HTML5, CSS3"/>
-      <img src="https://img.shields.io/badge/SQL-B5DBFF?style=for-the-badge&logoColor=1E4F8A" height="30" alt="SQL"/>
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><b>Data & Machine Learning</b></td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,sklearn,pytorch&theme=light" height="52" alt="Pandas, NumPy, Matplotlib, Scikit-learn, PyTorch"/>
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><b>AI</b></td>
-    <td valign="middle">
-      <img src="https://img.shields.io/badge/Hugging_Face-B5DBFF?style=for-the-badge&logo=huggingface&logoColor=1E4F8A" height="30" alt="Hugging Face"/>
-      <img src="https://img.shields.io/badge/LangGraph-B5DBFF?style=for-the-badge" height="30" alt="LangGraph"/>
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><b>Backend & Infrastructure</b></td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=fastapi,postgres,docker&theme=light" height="52" alt="FastAPI, PostgreSQL, Docker"/>
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><b>Analytics & Tools</b></td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=powerbi,git,github&theme=light" height="52" alt="Power BI, Git, GitHub"/>
-    </td>
-  </tr>
+<tr>
+<td width="33%" align="center">
+
+**11K+**
+
+<sub>Community followers</sub>
+
+</td>
+<td width="33%" align="center">
+
+**Tech Content**
+
+<sub>Tools & coding insights</sub>
+
+</td>
+<td width="33%" align="center">
+
+**Build in Public**
+
+<sub>Learning by shipping</sub>
+
+</td>
+</tr>
 </table>
 
-## Get in Touch
+<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Follow_@techiejay00_-789BC2?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
-Open to interesting projects, collaborations, and conversations around data and technology.
+## GitHub Activity
 
-<a href="mailto:its.me.nasrinpherdowsi@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-4A9BEA?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/></a>
+<div align="center">
 
-<sub><a href="https://github.com/CoderNeph">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/Nasrin-Pherdowsi">Projects</a> &nbsp;·&nbsp; <a href="mailto:its.me.nasrinpherdowsi@gmail.com">Email</a></sub>
+<img src="https://github-readme-stats.vercel.app/api?username=jaygohel-dev&show_icons=true&hide_border=true&bg_color=F4F8FC&title_color=245789&icon_color=4B91D1&text_color=40566F" height="165" alt="Jay's GitHub statistics"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=B5DBFF&height=90&section=footer&reversal=true" width="100%" alt=""/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaygohel-dev&layout=compact&hide_border=true&bg_color=F4F8FC&title_color=245789&text_color=40566F" height="165" alt="Most used programming languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=jaygohel-dev&hide_border=true&background=F4F8FC&ring=4B91D1&fire=4B91D1&currStreakLabel=245789&sideLabels=40566F&dates=789BC2" alt="GitHub contribution streak"/>
+
+</div>
+
+## Let's Connect
+
+I'm open to conversations, collaborations, and opportunities around SaaS, full-stack development, and building products.
+
+<div align="center">
+
+<a href="https://github.com/jaygohel-dev"><img src="https://img.shields.io/badge/GitHub-245789?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+&nbsp;
+<a href="https://cvzen.me"><img src="https://img.shields.io/badge/CVZen.me-4B91D1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CVZen.me"/></a>
+&nbsp;
+<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Instagram-789BC2?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+
+<br/><br/>
+
+*Build with purpose. Ship with consistency. Improve with every iteration.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,100:DBEAFE&height=90&section=footer" width="100%" alt="Footer"/>
+
+</div>
