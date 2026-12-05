@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=DCEEFF&height=210&section=header&text=Nasrin%20Pherdowsi&fontSize=44&fontColor=405D78&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Quantitative%20Research&descSize=16&descAlignY=60" width="100%" alt="Nasrin Pherdowsi, Data Analyst, Full-Stack Developer, Quantitative Research"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B5DBFF&height=210&section=header&text=Nasrin%20Pherdowsi&fontSize=44&fontColor=1E4F8A&fontAlignY=40&desc=Data%20Analyst%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Quantitative%20Research&descSize=16&descAlignY=60&descColor=1E4F8A" width="100%" alt="Nasrin Pherdowsi, Data Analyst, Full-Stack Developer, Quantitative Research"/>
 
 I work with data, explore complex problems, and build practical applications that turn ideas into useful solutions.
 
 <br/>
 
-<a href="https://github.com/CoderNeph"><img src="https://img.shields.io/badge/GitHub-405D78?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/CoderNeph"><img src="https://img.shields.io/badge/GitHub-1E5FAE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 &nbsp;
-<a href="https://github.com/Nasrin-Pherdowsi"><img src="https://img.shields.io/badge/Projects-607D9B?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
+<a href="https://github.com/Nasrin-Pherdowsi"><img src="https://img.shields.io/badge/Projects-4A9BEA?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 &nbsp;
-<a href="mailto:its.me.nasrinpherdowsi@gmail.com"><img src="https://img.shields.io/badge/Email-A9C8E5?style=for-the-badge&logo=gmail&logoColor=405D78" alt="Email"/></a>
+<a href="mailto:its.me.nasrinpherdowsi@gmail.com"><img src="https://img.shields.io/badge/Email-9CCBFF?style=for-the-badge&logo=gmail&logoColor=1E4F8A" alt="Email"/></a>
 
 </div>
 
@@ -30,7 +30,7 @@ I'm interested in the intersection of **data analytics, quantitative research, a
   <tr>
     <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=EAF4FF&height=36&text=01%20%C2%B7%20DATA%20ANALYTICS&fontSize=13&fontColor=405D78" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E3F1FF&height=36&text=01%20%C2%B7%20DATA%20ANALYTICS&fontSize=13&fontColor=1E4F8A" width="100%" alt=""/>
 
 ### Netflix User Engagement Analysis
 
@@ -41,7 +41,7 @@ Exploring user activity, viewing behaviour, and engagement patterns.
 </td>
     <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=EAF4FF&height=36&text=02%20%C2%B7%20QUANTITATIVE%20RESEARCH&fontSize=13&fontColor=405D78" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E3F1FF&height=36&text=02%20%C2%B7%20QUANTITATIVE%20RESEARCH&fontSize=13&fontColor=1E4F8A" width="100%" alt=""/>
 
 ### Quant Regime Detector
 
@@ -54,7 +54,7 @@ Analysing market behaviour and identifying distinct market regimes.
   <tr>
     <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=EAF4FF&height=36&text=03%20%C2%B7%20GROWTH%20ANALYTICS&fontSize=13&fontColor=405D78" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E3F1FF&height=36&text=03%20%C2%B7%20GROWTH%20ANALYTICS&fontSize=13&fontColor=1E4F8A" width="100%" alt=""/>
 
 ### Spotify Conversion Growth Analytics
 
@@ -65,7 +65,7 @@ Exploring conversion patterns, user journeys, and growth opportunities.
 </td>
     <td width="50%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=DCEEFF&height=36&text=04%20%C2%B7%20CURRENTLY%20BUILDING&fontSize=13&fontColor=405D78" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=B5DBFF&height=36&text=04%20%C2%B7%20CURRENTLY%20BUILDING&fontSize=13&fontColor=1E4F8A" width="100%" alt=""/>
 
 ### DataPilot
 
@@ -84,7 +84,7 @@ An AI-powered personal data analyst that makes data exploration more accessible.
     <td width="26%" valign="middle"><b>Languages</b></td>
     <td valign="middle">
       <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=light" height="52" alt="Python, C++, JavaScript, HTML5, CSS3"/>
-      <img src="https://img.shields.io/badge/SQL-DCEEFF?style=for-the-badge&logoColor=405D78" height="30" alt="SQL"/>
+      <img src="https://img.shields.io/badge/SQL-B5DBFF?style=for-the-badge&logoColor=1E4F8A" height="30" alt="SQL"/>
     </td>
   </tr>
   <tr>
@@ -96,8 +96,8 @@ An AI-powered personal data analyst that makes data exploration more accessible.
   <tr>
     <td valign="middle"><b>AI</b></td>
     <td valign="middle">
-      <img src="https://img.shields.io/badge/Hugging_Face-DCEEFF?style=for-the-badge&logo=huggingface&logoColor=405D78" height="30" alt="Hugging Face"/>
-      <img src="https://img.shields.io/badge/LangGraph-DCEEFF?style=for-the-badge" height="30" alt="LangGraph"/>
+      <img src="https://img.shields.io/badge/Hugging_Face-B5DBFF?style=for-the-badge&logo=huggingface&logoColor=1E4F8A" height="30" alt="Hugging Face"/>
+      <img src="https://img.shields.io/badge/LangGraph-B5DBFF?style=for-the-badge" height="30" alt="LangGraph"/>
     </td>
   </tr>
   <tr>
@@ -118,8 +118,8 @@ An AI-powered personal data analyst that makes data exploration more accessible.
 
 Open to interesting projects, collaborations, and conversations around data and technology.
 
-<a href="mailto:its.me.nasrinpherdowsi@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-607D9B?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/></a>
+<a href="mailto:its.me.nasrinpherdowsi@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-4A9BEA?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/></a>
 
 <sub><a href="https://github.com/CoderNeph">GitHub</a> &nbsp;·&nbsp; <a href="https://github.com/Nasrin-Pherdowsi">Projects</a> &nbsp;·&nbsp; <a href="mailto:its.me.nasrinpherdowsi@gmail.com">Email</a></sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=DCEEFF&height=90&section=footer&reversal=true" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B5DBFF&height=90&section=footer&reversal=true" width="100%" alt=""/>
