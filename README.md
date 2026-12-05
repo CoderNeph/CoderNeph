@@ -1,6 +1,6 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0F,50:650018,100:C1122F&height=190&section=header&text=JAY%20GOHEL&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=SAAS%20BUILDER%20%C2%B7%20FULL-STACK%20DEVELOPER%20%C2%B7%20IT%20ENGINEER&descSize=14&descAlignY=62&descColor=FFFFFF" width="100%" alt="Jay Gohel — SaaS Builder and Full-Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0F,50:650018,100:C1122F&height=190&section=header&text=JAY%20GOHEL&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=SAAS%20BUILDER%20%C2%B7%20FULL-STACK%20DEVELOPER%20%C2%B7%20IT%20ENGINEER&descSize=14&descAlignY=62&descColor=FFFFFF" width="100%" alt="Jay Gohel"/>
 
 ### Building products. Solving problems. Shipping ideas.
 
@@ -18,7 +18,7 @@ I build full-stack applications and SaaS products, from early concepts to deploy
 
 ---
 
-## About
+<img src="https://capsule-render.vercel.app/api?type=rect&color=650018&height=45&text=ABOUT&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%" alt="About"/>
 
 I'm a final-year IT Engineering student at **Gujarat Technological University**, interested in building useful software and turning ideas into real products.
 
@@ -30,7 +30,7 @@ My focus is on full-stack development, SaaS development, and product engineering
 - Strengthening problem-solving skills through Java and DSA.
 - Sharing coding insights, tools, and building experiences with the developer community.
 
-## What I'm Building
+<img src="https://capsule-render.vercel.app/api?type=rect&color=650018&height=45&text=WHAT%20I'M%20BUILDING&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%" alt="What I'm Building"/>
 
 <table>
 <tr>
@@ -54,7 +54,11 @@ Building a career-focused product that helps students create professional resume
 
 <img src="https://img.shields.io/badge/PRODUCT-LIVE-FFFFFF?style=for-the-badge&labelColor=650018" alt="Live product"/>
 
+<br/><br/>
+
 <img src="https://img.shields.io/badge/TYPE-SaaS-FFFFFF?style=for-the-badge&labelColor=650018" alt="SaaS"/>
+
+<br/><br/>
 
 <img src="https://img.shields.io/badge/PAYMENTS-Razorpay-FFFFFF?style=for-the-badge&labelColor=650018" alt="Razorpay integration"/>
 
@@ -62,7 +66,7 @@ Building a career-focused product that helps students create professional resume
 </tr>
 </table>
 
-## Selected Projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=650018&height=45&text=SELECTED%20PROJECTS&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%" alt="Selected Projects"/>
 
 <table>
 <tr>
@@ -95,7 +99,7 @@ Built using HTML, CSS, and JavaScript, with a focus on responsive layouts.
 </tr>
 </table>
 
-## Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=650018&height=45&text=TECH%20STACK&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%" alt="Tech Stack"/>
 
 <div align="center">
 
@@ -129,7 +133,7 @@ Built using HTML, CSS, and JavaScript, with a focus on responsive layouts.
 
 </div>
 
-## Currently Learning
+<img src="https://capsule-render.vercel.app/api?type=rect&color=650018&height=45&text=CURRENTLY%20LEARNING&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%" alt="Currently Learning"/>
 
 | Area | Focus |
 |---|---|
@@ -138,7 +142,7 @@ Built using HTML, CSS, and JavaScript, with a focus on responsive layouts.
 | Engineering | System Design |
 | Infrastructure | Cloud fundamentals |
 
-## Beyond the Code
+<img src="https://capsule-render.vercel.app/api?type=rect&color=650018&height=45&text=BEYOND%20THE%20CODE&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%" alt="Beyond the Code"/>
 
 I also create content around technology, developer tools, coding insights, and MVP strategies.
 
@@ -168,15 +172,19 @@ I also create content around technology, developer tools, coding insights, and M
 </tr>
 </table>
 
+<div align="center">
+
 <a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Follow_@techiejay00_-C1122F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
-## GitHub Activity
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=650018&height=45&text=GITHUB%20ACTIVITY&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%" alt="GitHub Activity"/>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jaygohel-dev&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=FFFFFF&icon_color=C1122F&text_color=BFC0C5" height="165" alt="Jay's GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=jaygohel-dev&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=FFFFFF&icon_color=C1122F&text_color=BFC0C5" height="165" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaygohel-dev&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=FFFFFF&text_color=BFC0C5" height="165" alt="Most used programming languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaygohel-dev&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=FFFFFF&text_color=BFC0C5" height="165" alt="Top languages"/>
 
 <br/>
 
@@ -184,7 +192,7 @@ I also create content around technology, developer tools, coding insights, and M
 
 </div>
 
-## Let's Connect
+<img src="https://capsule-render.vercel.app/api?type=rect&color=650018&height=45&text=LET'S%20CONNECT&fontSize=18&fontColor=FFFFFF&fontAlign=50&fontAlignY=55" width="100%" alt="Let's Connect"/>
 
 I'm open to conversations, collaborations, and opportunities around SaaS, full-stack development, and building products.
 
