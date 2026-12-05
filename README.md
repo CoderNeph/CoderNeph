@@ -1,6 +1,6 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE,100:93C5FD&height=190&section=header&text=JAY%20GOHEL&fontSize=48&fontColor=173B65&fontAlignY=40&desc=SAAS%20BUILDER%20%C2%B7%20FULL-STACK%20DEVELOPER%20%C2%B7%20IT%20ENGINEER&descSize=14&descAlignY=62&descColor=294D73" width="100%" alt="Jay Gohel — SaaS Builder and Full-Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0F,50:650018,100:C1122F&height=190&section=header&text=JAY%20GOHEL&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=SAAS%20BUILDER%20%C2%B7%20FULL-STACK%20DEVELOPER%20%C2%B7%20IT%20ENGINEER&descSize=14&descAlignY=62&descColor=FFFFFF" width="100%" alt="Jay Gohel — SaaS Builder and Full-Stack Developer"/>
 
 ### Building products. Solving problems. Shipping ideas.
 
@@ -8,11 +8,11 @@ I build full-stack applications and SaaS products, from early concepts to deploy
 
 <br/>
 
-<a href="https://github.com/jaygohel-dev"><img src="https://img.shields.io/badge/GitHub-245789?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/jaygohel-dev"><img src="https://img.shields.io/badge/GitHub-C1122F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 &nbsp;
-<a href="https://cvzen.me"><img src="https://img.shields.io/badge/CVZen.me-4B91D1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CVZen.me"/></a>
+<a href="https://cvzen.me"><img src="https://img.shields.io/badge/CVZen.me-650018?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CVZen.me"/></a>
 &nbsp;
-<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Instagram-789BC2?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Instagram-333333?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
@@ -52,11 +52,11 @@ Building a career-focused product that helps students create professional resume
 </td>
 <td width="35%" valign="middle" align="center">
 
-<img src="https://img.shields.io/badge/PRODUCT-LIVE-DBEAFE?style=for-the-badge&labelColor=245789" alt="Live product"/>
+<img src="https://img.shields.io/badge/PRODUCT-LIVE-FFFFFF?style=for-the-badge&labelColor=650018" alt="Live product"/>
 
-<img src="https://img.shields.io/badge/TYPE-SaaS-DBEAFE?style=for-the-badge&labelColor=245789" alt="SaaS"/>
+<img src="https://img.shields.io/badge/TYPE-SaaS-FFFFFF?style=for-the-badge&labelColor=650018" alt="SaaS"/>
 
-<img src="https://img.shields.io/badge/PAYMENTS-Razorpay-DBEAFE?style=for-the-badge&labelColor=245789" alt="Razorpay integration"/>
+<img src="https://img.shields.io/badge/PAYMENTS-Razorpay-FFFFFF?style=for-the-badge&labelColor=650018" alt="Razorpay integration"/>
 
 </td>
 </tr>
@@ -101,31 +101,31 @@ Built using HTML, CSS, and JavaScript, with a focus on responsive layouts.
 
 **Full-Stack Development**
 
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,ts&theme=light" height="52" alt="MongoDB, Express, React, Node.js, JavaScript, TypeScript"/>
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,ts&theme=dark" height="52" alt="MongoDB, Express, React, Node.js, JavaScript, TypeScript"/>
 
 <br/><br/>
 
 **Programming & Mobile Development**
 
-<img src="https://skillicons.dev/icons?i=java,flutter,dart&theme=light" height="52" alt="Java, Flutter, Dart"/>
+<img src="https://skillicons.dev/icons?i=java,flutter,dart&theme=dark" height="52" alt="Java, Flutter, Dart"/>
 
 <br/><br/>
 
 **Frontend & Styling**
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,redux&theme=light" height="52" alt="HTML, CSS, Tailwind CSS, Redux"/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,redux&theme=dark" height="52" alt="HTML, CSS, Tailwind CSS, Redux"/>
 
 <br/><br/>
 
 **Tools & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel,firebase,mysql,postman,vscode&theme=light" height="52" alt="Git, GitHub, Vercel, Firebase, MySQL, Postman, VS Code"/>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,firebase,mysql,postman,vscode&theme=dark" height="52" alt="Git, GitHub, Vercel, Firebase, MySQL, Postman, VS Code"/>
 
 <br/><br/>
 
 **Payments**
 
-<img src="https://img.shields.io/badge/Razorpay-245789?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay"/>
+<img src="https://img.shields.io/badge/Razorpay-C1122F?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay"/>
 
 </div>
 
@@ -168,19 +168,19 @@ I also create content around technology, developer tools, coding insights, and M
 </tr>
 </table>
 
-<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Follow_@techiejay00_-789BC2?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Follow_@techiejay00_-C1122F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 ## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jaygohel-dev&show_icons=true&hide_border=true&bg_color=F4F8FC&title_color=245789&icon_color=4B91D1&text_color=40566F" height="165" alt="Jay's GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=jaygohel-dev&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=FFFFFF&icon_color=C1122F&text_color=BFC0C5" height="165" alt="Jay's GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaygohel-dev&layout=compact&hide_border=true&bg_color=F4F8FC&title_color=245789&text_color=40566F" height="165" alt="Most used programming languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaygohel-dev&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=FFFFFF&text_color=BFC0C5" height="165" alt="Most used programming languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=jaygohel-dev&hide_border=true&background=F4F8FC&ring=4B91D1&fire=4B91D1&currStreakLabel=245789&sideLabels=40566F&dates=789BC2" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=jaygohel-dev&hide_border=true&background=0D0D0F&ring=C1122F&fire=FFFFFF&currStreakLabel=C1122F&sideLabels=BFC0C5&dates=888888" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -190,16 +190,16 @@ I'm open to conversations, collaborations, and opportunities around SaaS, full-s
 
 <div align="center">
 
-<a href="https://github.com/jaygohel-dev"><img src="https://img.shields.io/badge/GitHub-245789?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/jaygohel-dev"><img src="https://img.shields.io/badge/GitHub-C1122F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 &nbsp;
-<a href="https://cvzen.me"><img src="https://img.shields.io/badge/CVZen.me-4B91D1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CVZen.me"/></a>
+<a href="https://cvzen.me"><img src="https://img.shields.io/badge/CVZen.me-650018?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CVZen.me"/></a>
 &nbsp;
-<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Instagram-789BC2?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://instagram.com/techiejay00_"><img src="https://img.shields.io/badge/Instagram-333333?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 <br/><br/>
 
 *Build with purpose. Ship with consistency. Improve with every iteration.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,100:DBEAFE&height=90&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:650018,50:C1122F,100:0D0D0F&height=100&section=footer" width="100%" alt="Footer"/>
 
 </div>
