@@ -1,36 +1,157 @@
-# Nasrin Pherdowsi
-Data Analyst & Full-Stack Developer · Quantitative Research · Builder
 
-I build data-driven tools, analytical workflows, and practical applications—currently building **DataPilot**.
+<!-- ✦ HEADER -->
+<div align="center">
 
-[GitHub (CoderNeph)](https://github.com/CoderNeph) · [Profile (Nasrin-Pherdowsi)](https://github.com/Nasrin-Pherdowsi) · [Email](mailto:its.me.nasrinpherdowsi@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E9EDE5&height=155&section=header&text=Nasrin%20Pherdowsi&fontSize=42&fontColor=26352D&fontAlignY=48&desc=Data%20%7C%20Technology%20%7C%20Ideas&descSize=14&descAlignY=72&descColor=647568" width="100%" />
 
----
+<br/>
 
-## About
+### building things that make sense. ✳
 
-I focus on data analytics, quantitative research, and full-stack / SaaS product development. My background spans quantitative research, statistical analysis, and building software tools that turn raw or messy datasets into clear decisions.
+I work at the intersection of **data, technology & problem-solving.**
 
-Currently, I am building **DataPilot**, focused on streamlining data workflows and turning analytics into actionable tools. Across every project, I prioritize statistical rigor, clean code structure, and shipping practical solutions that solve real problems.
+[GitHub](https://github.com/CoderNeph) · [Profile](https://github.com/Nasrin-Pherdowsi) · [Email](mailto:its.me.nasrinpherdowsi@gmail.com)
 
----
+</div>
 
-## Technical Stack
+<br/>
 
-- **Languages:** Python, SQL, C++, JavaScript, HTML5, CSS3
-- **Data Analysis & Machine Learning:** Pandas, NumPy, Matplotlib, Scikit-learn, PyTorch, Hugging Face, LangGraph
-- **Backend, Databases, Infrastructure & BI:** FastAPI, Postgres, Docker, Power BI, Git & GitHub
+<!-- ABOUT -->
+## ✿ A little about me
 
----
+I'm **Nasrin** — a data analyst and full-stack developer who enjoys turning complex information into useful things.
 
-## Selected Projects
+- 📊 Exploring data analytics & quantitative research.
+- 🛠️ Building **DataPilot**, my personal AI-powered data project.
+- 🧩 Interested in intelligent systems and practical applications.
+- 🌱 Always learning, experimenting and building.
 
-- **[Netflix User Engagement Analysis](https://github.com/Nasrin-Pherdowsi/Netflix-User-Engagement-Analysis)** — End-to-end business analytics project evaluating streaming retention and churn drivers using Python and NumPy, emphasizing low-level numerical computing and structured behavioral metrics.
-- **[Quant Regime Detector](https://github.com/Nasrin-Pherdowsi/Quant-Regime-Detector)** — Event-driven quantitative backtesting framework using a Gaussian Hidden Markov Model (HMM) trained on rolling volatility to classify market regimes dynamically and manage drawdown risk.
-- **[Spotify Conversion Growth Analytics](https://github.com/Nasrin-Pherdowsi/Spotify-Conversion-Growth-Analytics)** — Data analysis of user behavior and conversion patterns using cohort analysis, demographic segmentation, and behavioral tracking to address declining Free-to-Premium conversion.
+<br/>
 
----
+<!-- CURRENT FOCUS -->
+<div align="center">
 
-## Connect
+### ✦ currently working on
 
-You can browse my repositories on [CoderNeph](https://github.com/CoderNeph) or [Nasrin-Pherdowsi](https://github.com/Nasrin-Pherdowsi), or reach out directly via [its.me.nasrinpherdowsi@gmail.com](mailto:its.me.nasrinpherdowsi@gmail.com).
+**DataPilot**
+
+An AI-powered data analysis project focused on making data workflows simpler and more useful.
+
+[Explore the project →](https://github.com/CoderNeph)
+
+</div>
+
+<br/>
+
+<!-- TOOLKIT -->
+## ⌘ Things I work with
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,mysql" />
+
+**Data & Machine Learning**
+
+<img src="https://skillicons.dev/icons?i=pandas,numpy,pytorch,sklearn" />
+
+**Development & Tools**
+
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,docker,git,github" />
+
+Also exploring: Power BI · Hugging Face · LangGraph
+
+<br/>
+
+<!-- PROJECTS -->
+## ✧ Selected work
+
+A few things I've been working on.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎬 Netflix User Engagement
+
+Exploring user behaviour, engagement, retention and churn through data analysis.
+
+**Stack:** Python · NumPy
+
+[View project ↗](https://github.com/Nasrin-Pherdowsi/Netflix-User-Engagement-Analysis)
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 Quant Regime Detector
+
+A quantitative framework that identifies changing market conditions using Hidden Markov Models.
+
+**Stack:** Python · HMM · Quantitative Research
+
+[View project ↗](https://github.com/Nasrin-Pherdowsi/Quant-Regime-Detector)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎧 Spotify Growth Analytics
+
+Studying user conversion patterns and the journey from Free to Premium.
+
+**Stack:** Python · Cohort Analysis · Segmentation
+
+[View project ↗](https://github.com/Nasrin-Pherdowsi/Spotify-Conversion-Growth-Analytics)
+
+</td>
+<td width="50%" valign="top">
+
+### ✳ More experiments
+
+Exploring new ideas across analytics, AI and software development.
+
+More projects and experiments are on my GitHub.
+
+[Browse repositories ↗](https://github.com/CoderNeph?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- GITHUB ACTIVITY -->
+## ⊹ GitHub corner
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=CoderNeph&show_icons=true&hide_border=true&bg_color=ffffff&title_color=526B58&icon_color=829B86&text_color=454C46" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoderNeph&layout=compact&hide_border=true&bg_color=ffffff&title_color=526B58&text_color=454C46" width="41%" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=CoderNeph&hide_border=true&background=FFFFFF&ring=829B86&fire=C49A6C&currStreakLabel=526B58&sideLabels=526B58&dates=777777" width="75%" />
+
+</div>
+
+<br/>
+
+<!-- CONNECT -->
+<div align="center">
+
+### ☁ Let's connect
+
+Have an interesting idea, project or opportunity?
+
+I'm always happy to connect and exchange ideas.
+
+[![GitHub](https://img.shields.io/badge/GitHub-26352D?style=flat-square&logo=github&logoColor=white)](https://github.com/CoderNeph)
+[![Email](https://img.shields.io/badge/Email-829B86?style=flat-square&logo=gmail&logoColor=white)](mailto:its.me.nasrinpherdowsi@gmail.com)
+
+<br/>
+
+<sub>made with curiosity & a little bit of ☕</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E9EDE5&height=65&section=footer" width="100%" />
+
+</div>
